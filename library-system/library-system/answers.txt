@@ -1,0 +1,64 @@
+## Long Question — Library System
+
+Answer each question in the space provided. Do not change the section headings.
+
+---
+
+### Q1 — Encapsulation (4 marks)
+In `Book.java`, the `authors` field is private and both the constructor
+and the `authors()` method use defensive copies.
+
+Explain WHY defensive copies are necessary here. What would go wrong if:
+(a) the constructor stored the original list reference instead of a copy?
+(b) the `authors()` method returned the internal list directly?
+
+Your answer:
+
+
+
+
+---
+
+### Q2 — Inheritance (4 marks)
+`PublicLibrary` and `AcademicLibrary` both extend the abstract class `Library`
+and each provides its own implementation of `calculateLateFee(int daysLate)`.
+
+(a) Why is `calculateLateFee` declared `abstract` in `Library` instead of
+    giving it a default implementation?
+(b) What would happen if you tried to instantiate `Library` directly
+    (e.g. `new Library("My Library")`)? Why?
+
+Your answer:
+
+
+
+
+---
+
+### Q3 — State management (4 marks)
+The `Loan` constructor calls `book.checkOut()`, and `Loan.returnBook()` calls
+`book.checkIn()`.
+
+Why is it a good design decision to place these calls inside `Loan` rather
+than requiring the caller (e.g. `Library.issueLoan`) to call them manually?
+Name the OOP principle this decision supports.
+
+Your answer:
+
+
+
+
+---
+
+### Q4 — Collections (3 marks)
+`Library.getActiveLoans()` returns a filtered, unmodifiable list.
+
+(a) What Java stream operation would you use to filter only ACTIVE loans?
+(b) Why should `getActiveLoans()` return an unmodifiable list instead of
+    the raw internal list?
+
+Your answer:
+
+
+
+
